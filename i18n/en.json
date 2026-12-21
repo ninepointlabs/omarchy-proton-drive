@@ -1,0 +1,62 @@
+{
+  "title": "Drive for Proton",
+  "tooltip": "Drive for Proton",
+  "tooltip.transferring": "Drive for Proton · %1",
+  "tooltip.signedOut": "Drive for Proton · signed out",
+
+  "section.my-files": "My files",
+  "section.shared-with-me": "Shared with me",
+  "section.shared-by-me": "Shared by me",
+  "section.devices": "Computers",
+  "section.trash": "Trash",
+
+  "hero.top": "Proton Drive",
+  "hero.items": { "one": "%1 item", "other": "%1 items" },
+  "hero.loading": "Loading…",
+  "hero.signedOut": "Signed out",
+
+  "notice.missing": "The proton-drive command is not installed. Install Proton's Drive CLI, for example with: yay -S proton-drive-cli-bin",
+  "notice.signedOut": "Sign in to browse your Proton Drive. Your browser opens Proton's own sign-in page; this plugin never sees your password.",
+  "notice.thirdParty": "This is a third-party application not officially supported by Proton.",
+  "notice.signingIn": "Finish signing in in your browser. This panel picks up from there.",
+  "notice.empty": "This folder is empty.",
+  "notice.truncated": "Only the first %1 items are shown.",
+  "notice.confirmTrash": "Press Delete again to move “%1” to the trash.",
+
+  "action.signIn": "Sign in",
+  "action.cancel": "Cancel",
+  "action.back": "Back (Backspace)",
+  "action.upload": "Upload here (u)",
+  "action.refresh": "Refresh (r)",
+  "action.download": "Download (d)",
+  "action.trash": "Move to trash (Delete)",
+
+  "upload.title": "Upload to Proton Drive",
+
+  "status.downloading": "Downloading %1…",
+  "status.uploading": "Uploading %1…",
+  "status.uploadingMany": { "one": "Uploading %1 file…", "other": "Uploading %1 files…" },
+  "status.trashing": "Moving %1 to the trash…",
+  "status.downloadDone": "Downloaded %1",
+  "status.uploadDone": "Uploaded %1",
+  "status.trashDone": "Moved %1 to the trash",
+  "status.copied": "Copied the path",
+  "status.queued": { "one": "%1 more waiting", "other": "%1 more waiting" },
+
+  "notify.files": { "one": "%1 file", "other": "%1 files" },
+  "notify.downloadDone": "Download finished",
+  "notify.uploadDone": "Upload finished",
+  "notify.downloadFailed": "Download failed",
+  "notify.uploadFailed": "Upload failed",
+  "notify.trashFailed": "Could not move to the trash",
+  "notify.savedTo": "%1 saved to %2",
+
+  "error.list": "Could not list this folder.",
+  "error.unreadable": "The proton-drive command answered with something this plugin could not read.",
+  "error.transfer": "The transfer failed.",
+  "error.skipped": "Nothing was transferred: the item was skipped.",
+  "error.trash": "Could not move the item to the trash.",
+  "error.signIn": "Signing in did not finish.",
+  "error.signInUrl": "Could not get a sign-in address. Run proton-drive auth login in a terminal instead.",
+  "error.chooser": "The file chooser could not be opened."
+}

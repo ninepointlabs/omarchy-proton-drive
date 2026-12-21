@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "ninepointlabs.proton-drive",
+  "name": "Drive for Proton",
+  "version": "0.1.0",
+  "author": "Nine Point Labs",
+  "license": "MIT",
+  "description": "Browse Proton Drive from the Omarchy bar: open folders, download, upload and trash files, through Proton's own proton-drive CLI. Unofficial; not affiliated with or supported by Proton.",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Drive for Proton",
+    "description": "A keyboard-driven file browser for Proton Drive, with downloads, uploads and trash.",
+    "category": "Network",
+    "aliases": [
+      "proton-drive",
+      "proton",
+      "drive",
+      "cloud",
+      "files"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "downloadFolder": "~/Downloads",
+      "notify": true
+    },
+    "schema": [
+      {
+        "key": "downloadFolder",
+        "type": "string",
+        "label": "Download folder",
+        "defaultValue": "~/Downloads",
+        "description": "Where downloads are saved. A file that already exists there is kept, and the new one gets a suffixed name."
+      },
+      {
+        "key": "notify",
+        "type": "boolean",
+        "label": "Notifications",
+        "defaultValue": true,
+        "description": "Announce finished and failed downloads and uploads."
+      }
+    ]
+  }
+}
